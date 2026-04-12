@@ -59,7 +59,7 @@
     <string name="about">О приложении</string>
     <string name="screen_time_calculation_method">Как происходит расчёт</string>
     <string name="screen_time_calculation_method_part_1_title">Как рассчитывается экранное время?</string>
-    <string name="screen_time_calculation_method_part_1_details">Это приложение рассчитывается экранное время основываясь на событиях открытия/закрытия приложений записываемых системой Android. Время считается только для приложений на переднем плане. Приложения запущенные в фоновом режиме не учитываются.</string>
+    <string name="screen_time_calculation_method_part_1_details">Это приложение раcсчитывает экранное время основываясь на событиях открытия/закрытия приложений записываемых системой Android. Время считается только для приложений на переднем плане. Приложения запущенные в фоновом режиме не учитываются.</string>
     <string name="screen_time_calculation_method_part_2_title">Случаи когда экранное время может был не учтено</string>
     <string name="screen_time_calculation_method_part_2_details">- Если ОС Android не запишет событие открытия или закрытия приложения, время проведённое в приложении не будет учтено.\n\n- Если приложение удалено, Android очищает все события открытия/закрытия для этого приложения. Поэтому время проведённое в этом приложении отображаться не будет.</string>
     <string name="screen_time_calculation_method_part_3_title">Как рассчитывается экранное время при одновременном использовании нескольких приложений на переднем плане?</string>
